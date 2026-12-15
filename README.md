@@ -63,5 +63,14 @@ A collection of LeetCode SQL solutions to practice database concepts, improve qu
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GulabNarware/Leetcode-SQL/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/GulabNarware/Leetcode-SQL/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GulabNarware/Leetcode-SQL/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/GulabNarware/Leetcode-SQL/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 <!---LeetCode Topics End-->
